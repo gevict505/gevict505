@@ -50,3 +50,13 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer" width="100%" />
 </p>
+
+### 🎮 Play Tic-Tac-Toe
+Click any square to make your move (You are **X**):
+
+| | | |
+| :---: | :---: | :---: |
+| [⬜](./tictactoe/move-1.md) | [⬜](./tictactoe/move-2.md) | [⬜](./tictactoe/move-3.md) |
+| [⬜](./tictactoe/move-4.md) | [⬜](./tictactoe/move-5.md) | [⬜](./tictactoe/move-6.md) |
+| [⬜](./tictactoe/move-7.md) | [⬜](./tictactoe/move-8.md) | [⬜](./tictactoe/move-9.md) |
+
